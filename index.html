@@ -258,7 +258,15 @@
     border-radius: var(--radius-lg);
     border: 1px solid var(--color-border);
     box-shadow: var(--shadow-strong);
-    padding: 28px;
+    padding: 14px;
+  }
+  .hero-visual img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    border-radius: calc(var(--radius-lg) - 8px);
   }
 
   /* Calculator */
@@ -783,18 +791,7 @@
         </div>
       </div>
       <div class="hero-visual">
-        <svg viewBox="0 0 400 320" xmlns="http://www.w3.org/2000/svg">
-          <rect width="400" height="320" rx="16" fill="#FBF5EA"/>
-          <rect x="30" y="150" width="340" height="130" rx="6" fill="#F3E7D3"/>
-          <polygon points="200,50 350,150 50,150" fill="#D1552A"/>
-          <rect x="80" y="150" width="240" height="120" fill="#FFF9F0" stroke="#E7D8BC" stroke-width="2"/>
-          <rect x="185" y="200" width="50" height="70" fill="#AD431F"/>
-          <rect x="105" y="175" width="45" height="45" fill="#C9932E" opacity="0.35"/>
-          <rect x="250" y="175" width="45" height="45" fill="#C9932E" opacity="0.35"/>
-          <rect x="105" y="175" width="45" height="45" fill="none" stroke="#AD431F" stroke-width="2"/>
-          <rect x="250" y="175" width="45" height="45" fill="none" stroke="#AD431F" stroke-width="2"/>
-          <rect x="20" y="278" width="360" height="10" rx="4" fill="#E7D8BC"/>
-        </svg>
+        <img src="img/hero-house.jpg" width="1600" height="1200" alt="Двухэтажный дом под ключ в Анапе: белый фасад с деревянными акцентами, панорамные окна и терраса">
       </div>
     </div>
   </section>

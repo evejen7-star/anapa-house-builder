@@ -227,6 +227,11 @@
     margin: 0 auto;
     text-align: center;
   }
+  .hero-body {
+    max-width: 900px;
+    margin: 40px auto 0;
+    text-align: center;
+  }
   .hero h1 {
     font-size: clamp(2.1rem, 1.5rem + 2.4vw, 3.2rem);
     margin-bottom: .45em;
@@ -261,7 +266,7 @@
     border: 1px solid var(--color-border);
     box-shadow: var(--shadow-strong);
     padding: 14px;
-    margin-top: 52px;
+    margin-top: 26px;
   }
   .hero-visual img {
     display: block;
@@ -721,8 +726,9 @@
     .header-actions .btn-primary.header-cta { display: none; }
     .hamburger { display: flex; }
     .hero { padding: 44px 0 60px; }
-    .hero-visual { margin-top: 28px; padding: 8px; }
+    .hero-visual { margin-top: 20px; padding: 8px; }
     .hero-visual img { aspect-ratio: 16/9; }
+    .hero-body { margin-top: 28px; }
     .hero-cta-row .btn { width: 100%; justify-content: center; }
     .hero-stats { grid-template-columns: repeat(3, 1fr); gap: 14px; }
     .hero-stat b { font-size: 1.25rem; }
@@ -783,6 +789,11 @@
     <div class="container">
       <div class="hero-head">
         <h1>Дом под ключ в Анапе и районе – от фундамента до отделки</h1>
+      </div>
+      <div class="hero-visual">
+        <img src="img/hero-house-cinema.jpg" width="2560" height="1097" alt="Двухэтажный дом под ключ в Анапе: белый фасад с деревянными акцентами, панорамные окна и терраса">
+      </div>
+      <div class="hero-body">
         <p class="lead">Строительная компания «АнапаДом» – 12 лет строим частные дома в Анапе, Витязево, Джемете, Супсехе и станицах Анапского района. Своя бригада, без субподрядчиков, фиксированная смета в договоре.</p>
         <div class="hero-cta-row">
           <a href="#calculator" class="btn btn-primary">Рассчитать стоимость дома</a>
@@ -794,9 +805,6 @@
           <div class="hero-stat"><b>180+</b><span>сданных домов</span></div>
           <div class="hero-stat"><b>18 чел.</b><span>своя бригада</span></div>
         </div>
-      </div>
-      <div class="hero-visual">
-        <img src="img/hero-house-cinema.jpg" width="2560" height="1097" alt="Двухэтажный дом под ключ в Анапе: белый фасад с деревянными акцентами, панорамные окна и терраса">
       </div>
     </div>
   </section>

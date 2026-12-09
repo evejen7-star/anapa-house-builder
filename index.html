@@ -552,8 +552,17 @@
   .portfolio-thumb {
     aspect-ratio: 4/3;
     background: var(--color-bg-alt);
+    overflow: hidden;
   }
   .portfolio-thumb svg { width: 100%; height: 100%; }
+  .portfolio-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+  }
+  .portfolio-card:hover .portfolio-thumb img { transform: scale(1.04); }
   .portfolio-info { padding: 18px 20px 22px; }
   .portfolio-info h3 { font-size: 1.02rem; margin-bottom: 8px; }
   .portfolio-meta { list-style: none; padding: 0; margin: 0; font-size: .85rem; color: var(--color-text-soft); }
@@ -992,12 +1001,7 @@
       <div class="portfolio-grid">
         <div class="portfolio-card">
           <div class="portfolio-thumb">
-            <svg viewBox="0 0 300 225" xmlns="http://www.w3.org/2000/svg">
-              <rect width="300" height="225" fill="#F3E7D3"/>
-              <polygon points="150,60 240,120 60,120" fill="#AD431F"/>
-              <rect x="80" y="120" width="140" height="80" fill="#FFF9F0" stroke="#E7D8BC" stroke-width="2"/>
-              <rect x="140" y="150" width="24" height="50" fill="#D1552A"/>
-            </svg>
+            <img src="img/portfolio-dzhemete.svg" alt="Одноэтажный дом с мансардой из керамоблока в Джемете" loading="lazy" width="1200" height="900">
           </div>
           <div class="portfolio-info">
             <h3>Проект «Джемете»</h3>
@@ -1012,14 +1016,7 @@
 
         <div class="portfolio-card">
           <div class="portfolio-thumb">
-            <svg viewBox="0 0 300 225" xmlns="http://www.w3.org/2000/svg">
-              <rect width="300" height="225" fill="#F3E7D3"/>
-              <polygon points="150,45 250,110 50,110" fill="#D1552A"/>
-              <rect x="70" y="110" width="160" height="95" fill="#FFF9F0" stroke="#E7D8BC" stroke-width="2"/>
-              <rect x="90" y="130" width="35" height="35" fill="#C9932E" opacity="0.4"/>
-              <rect x="175" y="130" width="35" height="35" fill="#C9932E" opacity="0.4"/>
-              <rect x="140" y="165" width="20" height="40" fill="#AD431F"/>
-            </svg>
+            <img src="img/portfolio-vityazevo.svg" alt="Двухэтажный кирпичный дом с балконом в Витязево" loading="lazy" width="1200" height="900">
           </div>
           <div class="portfolio-info">
             <h3>Проект «Витязево»</h3>
@@ -1034,12 +1031,7 @@
 
         <div class="portfolio-card">
           <div class="portfolio-thumb">
-            <svg viewBox="0 0 300 225" xmlns="http://www.w3.org/2000/svg">
-              <rect width="300" height="225" fill="#F3E7D3"/>
-              <polygon points="150,70 220,120 80,120" fill="#C9932E"/>
-              <rect x="90" y="120" width="120" height="70" fill="#FFF9F0" stroke="#E7D8BC" stroke-width="2"/>
-              <rect x="135" y="145" width="20" height="45" fill="#AD431F"/>
-            </svg>
+            <img src="img/portfolio-supsekh.svg" alt="Компактный одноэтажный дом из газобетона в Супсехе" loading="lazy" width="1200" height="900">
           </div>
           <div class="portfolio-info">
             <h3>Проект «Супсех»</h3>
@@ -1054,14 +1046,7 @@
 
         <div class="portfolio-card">
           <div class="portfolio-thumb">
-            <svg viewBox="0 0 300 225" xmlns="http://www.w3.org/2000/svg">
-              <rect width="300" height="225" fill="#F3E7D3"/>
-              <polygon points="150,40 255,110 45,110" fill="#AD431F"/>
-              <rect x="65" y="110" width="170" height="100" fill="#FFF9F0" stroke="#E7D8BC" stroke-width="2"/>
-              <rect x="85" y="130" width="35" height="35" fill="#C9932E" opacity="0.4"/>
-              <rect x="180" y="130" width="35" height="35" fill="#C9932E" opacity="0.4"/>
-              <rect x="138" y="170" width="24" height="40" fill="#D1552A"/>
-            </svg>
+            <img src="img/portfolio-anapa.svg" alt="Современный двухэтажный каркасный дом с панорамным остеклением в Анапе" loading="lazy" width="1200" height="900">
           </div>
           <div class="portfolio-info">
             <h3>Проект «Анапа»</h3>
